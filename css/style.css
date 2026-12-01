@@ -1,0 +1,142 @@
+/* Definição de Fontes */
+@font-face {
+    font-family: "Unbounded";
+    src: url("../fonts/Unbounded-Bold.ttf")
+    format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("../fonts/Poppins-Regular.ttf")
+    format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Reset CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilo CSS */
+body {
+    background-color: #0E1014;
+    color: #FFFFFF;
+}
+
+header img {
+    display: block;
+    margin: 75px auto 0;
+}
+
+h1 {
+    font-size: 64px;
+    font-family: "Unbounded", sans-serif;
+    text-align: center;
+    margin-top: 60px;
+}
+
+h1 span {
+    color: #9747FF;
+}
+
+p {
+    font-size: 24px;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    margin: 24px auto 0;
+    width: 100%;
+    max-width: 792px;
+}
+
+a {
+    font-size: 24px;
+    color: #FFFFFF;
+    background-color: #9747FF;
+    text-decoration: none;
+    width: 340px;
+    height: 66px;
+    display: block;
+    text-align: center;
+    line-height: 66px;
+    border-radius: 36px;
+    margin: 40px auto;
+}
+
+a:hover {
+    background-color: #8233E8;
+}
+
+section img {
+    display: block;
+    width: 100%;
+    max-width: 792px;
+    height: auto;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    header img {
+        display: block;
+        margin: 75px 0 0 0;
+    }
+
+    h1 {
+        font-size: 40px;
+        line-height: 1.55;
+        margin-top: 0;
+    }
+
+    p {
+        font-size: 23px;
+        width: 100%;
+        max-width: 440px;
+    }
+
+    a {
+        font-size: 23px;
+        width: 314px;
+        height: 84px;
+        line-height: 84px;
+        margin: 48px auto 40px;
+    }
+
+    section img {
+        width: 100%;
+        max-width: 440px;
+        height: auto;
+    }
+}
+
+@media (max-width: 375px) {
+    header img {
+        margin: 32px auto 0;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    p {
+        font-size: 18px;
+        width: 100%;
+    }
+
+    a {
+        font-size: 20px;
+        width: 251px;
+        height: 66px;
+        line-height: 66px;
+    }
+
+    section img {
+        width: 100%;
+        height: auto;
+    }
+}
